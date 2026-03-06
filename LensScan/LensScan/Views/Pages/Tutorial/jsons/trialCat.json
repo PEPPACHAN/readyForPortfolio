@@ -1,0 +1,82 @@
+{
+    "title": {
+        "en": "Maine Coon",
+        "ru": "Мейн-кун",
+        "de": "Maine Coon",
+        "it": "Maine Coon",
+        "fr": "Maine Coon",
+        "es": "Maine Coon"
+    },
+    "objectType": {
+        "en": "Cat",
+        "ru": "Кот",
+        "de": "Katze",
+        "it": "Gatto",
+        "fr": "Chat",
+        "es": "Gato"
+    },
+    "firstparameterType": {
+        "en": "price",
+        "ru": "цена",
+        "de": "Preis",
+        "it": "prezzo",
+        "fr": "prix",
+        "es": "precio"
+    },
+    "parameterType": {
+        "en": "weight",
+        "ru": "вес",
+        "de": "Gewicht",
+        "it": "peso",
+        "fr": "poids",
+        "es": "peso"
+    },
+    "firstparameterValue": "$200",
+    "parameterValue": "6-12 kg",
+    "description": {
+        "en": "The Maine Coon is the largest breed of cat. It is distinguished by its powerful, muscular body and strong legs.Maine Coon cats are quite docile, very playful and friendly. They enjoy human company and love attention from their owner.Often these animals can be found curled up in rather strange places. Maine Coons lead an active lifestyle: they like to climb high and imitate hunting. Maine Coons can make sounds reminiscent of chirping.",
+        "ru": "Мейн-кун - самая крупная порода кошек. Отличается мощным, мускулистым телом и сильными ногами. Мейн-куны довольно послушные, очень игривые и дружелюбные. Они любят компанию людей и обожают внимание своего владельца. Часто этих животных можно найти свернувшимися калачиком в довольно странных местах. Мейн-куны ведут активный образ жизни: любят высоко лазать и имитировать охоту. Мейн-куны могут издавать звуки, напоминающие чириканье.",
+        "de": "Die Maine Coon ist die größte Katzenrasse. Sie zeichnet sich durch einen kräftigen, muskulösen Körper und starke Beine aus. Maine Coon-Katzen sind recht gelehrig, sehr verspielt und freundlich. Sie genießen die Gesellschaft von Menschen und lieben die Aufmerksamkeit ihres Besitzers. Oft findet man diese Tiere zusammengerollt an seltsamen Orten. Maine Coons führen einen aktiven Lebensstil: Sie klettern gerne hoch und imitieren die Jagd. Maine Coons können Geräusche von sich geben, die an Zwitschern erinnern.",
+        "it": "Il Maine Coon è la razza di gatto più grande. Si distingue per il suo corpo potente e muscoloso e le gambe forti. I gatti Maine Coon sono abbastanza docili, molto giocosi e amichevoli. Amano la compagnia umana e adorano le attenzioni del loro proprietario. Spesso questi animali possono essere trovati rannicchiati in posti piuttosto strani. I Maine Coon conducono uno stile di vita attivo: amano arrampicarsi in alto e imitare la caccia. I Maine Coon possono emettere suoni che ricordano il cinguettio.",
+        "fr": "Le Maine Coon est la plus grande race de chat. Il se distingue par son corps puissant et musclé et ses pattes fortes. Les chats Maine Coon sont assez dociles, très joueurs et amicaux. Ils apprécient la compagnie humaine et adorent l'attention de leur propriétaire. On trouve souvent ces animaux recroquevillés dans des endroits plutôt étranges. Les Maine Coons mènent une vie active : ils aiment grimper haut et imiter la chasse. Les Maine Coons peuvent émettre des sons qui rappellent des gazouillis.",
+        "es": "El Maine Coon es la raza de gato más grande. Se distingue por su cuerpo poderoso y musculoso y sus fuertes patas. Los gatos Maine Coon son bastante dóciles, muy juguetones y amigables. Disfrutan de la compañía humana y adoran la atención de su dueño. A menudo se puede encontrar a estos animales acurrucados en lugares bastante extraños. Los Maine Coon llevan un estilo de vida activo: les gusta trepar alto e imitar la caza. Los Maine Coon pueden emitir sonidos que recuerdan a los chirridos."
+    },
+    "links": [
+        {
+            "imageUrl": "main1",
+            "websiteUrl": "bestcat.com",
+            "websiteTitle": "Maine Coon - Super cat"
+        },
+        {
+            "imageUrl": "main2",
+            "websiteUrl": "mainecoon.com",
+            "websiteTitle": "Favorite Breed"
+        },
+    ],
+    "interestingFacts": [
+        {
+            "en": "The ancestors of the Maine Coon were long-haired cats brought to the American state of Maine by sailors in the 1850s. The animals were crossed with local short-haired cats.",
+            "ru": "Предками мейн-кунов были длинношерстные кошки, завезенные в американский штат Мэн моряками в 1850-х годах. Эти животные скрещивались с местными короткошерстными кошками.",
+            "de": "Die Vorfahren der Maine Coon waren langhaarige Katzen, die in den 1850er Jahren von Seeleuten in den amerikanischen Bundesstaat Maine gebracht wurden. Die Tiere wurden mit lokalen kurzhaarigen Katzen gekreuzt.",
+            "it": "Gli antenati del Maine Coon erano gatti a pelo lungo portati nello stato americano del Maine dai marinai nel 1850. Gli animali furono incrociati con gatti locali a pelo corto.",
+            "fr": "Les ancêtres du Maine Coon étaient des chats à poils longs amenés dans l'état américain du Maine par des marins dans les années 1850. Les animaux ont été croisés avec des chats locaux à poils courts.",
+            "es": "Los antepasados del Maine Coon eran gatos de pelo largo traídos al estado americano de Maine por marineros en la década de 1850. Los animales se cruzaron con gatos locales de pelo corto."
+        },
+        {
+            "en": "Males weigh from 6 to 12 kg, and neutered individuals up to 13 kg. Females weigh 4.5-7 kg, and sterilized cats subsequently gain up to 7.5 kg.",
+            "ru": "Самцы весят от 6 до 12 кг, а кастрированные особи - до 13 кг. Самки весят 4,5-7 кг, а стерилизованные кошки впоследствии набирают до 7,5 кг.",
+            "de": "Männchen wiegen zwischen 6 und 12 kg, kastrierte Tiere bis zu 13 kg. Weibchen wiegen 4,5-7 kg, sterilisierte Katzen nehmen anschliessend bis zu 7,5 kg zu.",
+            "it": "I maschi pesano dai 6 ai 12 kg e gli individui sterilizzati fino a 13 kg. Le femmine pesano 4,5-7 kg e le gatte sterilizzate successivamente arrivano a pesare fino a 7,5 kg.",
+            "fr": "Les mâles pèsent de 6 à 12 kg et les individus castrés jusqu'à 13 kg. Les femelles pèsent 4,5 à 7 kg et les chattes stérilisées prennent ensuite jusqu'à 7,5 kg.",
+            "es": "Los machos pesan de 6 a 12 kg y los individuos castrados hasta 13 kg. Las hembras pesan entre 4,5 y 7 kg, y las gatas esterilizadas posteriormente ganan hasta 7,5 kg."
+        },
+        {
+            "en": "Maine Coon cats are highly susceptible to a heart condition called hypertrophic cardiomyopathy.",
+            "ru": "Кошки породы мейн-кун очень восприимчивы к сердечному заболеванию, называемому гипертрофической кардиомиопатией.",
+            "de": "Maine Coon-Katzen sind sehr anfällig für eine Herzerkrankung, die als hypertrophe Kardiomyopathie bezeichnet wird.",
+            "it": "I gatti Maine Coon sono molto suscettibili a una condizione cardiaca chiamata cardiomiopatia ipertrofica.",
+            "fr": "Les chats Maine Coon sont très sensibles à une maladie cardiaque appelée cardiomyopathie hypertrophique.",
+            "es": "Los gatos Maine Coon son muy susceptibles a una afección cardíaca llamada cardiomiopatía hipertrófica."
+        }
+    ]
+}

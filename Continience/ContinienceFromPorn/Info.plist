@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict/>
+	</array>
+    
+    <key>UIAppFonts</key>
+        <array>
+            <string>ActayWide-Bold.otf</string>
+            <string>ActayWide-BoldItalic.otf</string>
+            <string>Шрифт Lineyka Regular.ttf</string>
+            <string>Inter-VariableFont_opsz,wght.ttf</string>
+            
+        </array>
+        
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+</dict>
+</plist>

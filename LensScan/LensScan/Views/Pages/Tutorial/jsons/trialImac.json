@@ -1,0 +1,91 @@
+{
+    "firstparameterValue": "$1 754",
+    "parameterValue": "iMac 27'",
+    "links": [
+        {
+            "imageUrl": "mac1",
+            "websiteUrl": "istoremac.com",
+            "websiteTitle": "2025 iMac Models"
+        },
+        {
+            "imageUrl": "mac2",
+            "websiteUrl": "bestlaptop.com",
+            "websiteTitle": "How to choose a Mac model"
+        },
+    ],
+        "title": {
+            "en": "iMac",
+            "ru": "iMac",
+            "de": "iMac",
+            "it": "iMac",
+            "fr": "iMac",
+            "es": "iMac"
+        },
+        "objectType": {
+            "en": "Computer",
+            "ru": "Компьютер",
+            "de": "Computer",
+            "it": "Computer",
+            "fr": "Ordinateur",
+            "es": "Ordenador"
+        },
+        "firstparameterType": {
+            "en": "Avg. Price",
+            "ru": "Средняя цена",
+            "de": "Durchschnittspreis",
+            "it": "Prezzo medio",
+            "fr": "Prix moyen",
+            "es": "Precio promedio"
+        },
+        "parameterType": {
+            "en": "Model",
+            "ru": "Модель",
+            "de": "Modell",
+            "it": "Modello",
+            "fr": "Modèle",
+            "es": "Modelo"
+        },
+        "description": {
+            "en": "A series of all-in-one personal computers created by Apple Inc. in 1998. The compact computer case houses a monitor and all system components, including a slot-loading SuperDrive CD/DVD drive.",
+            "ru": "Серия персональных компьютеров «всё в одном», созданная Apple Inc. в 1998 году. Компактный корпус компьютера содержит монитор и все компоненты системы, включая щелевой дисковод SuperDrive CD/DVD.",
+            "de": "Eine Serie von All-in-One-Personalcomputern, die 1998 von Apple Inc. entwickelt wurden. Das kompakte Computergehäuse beherbergt einen Monitor und alle Systemkomponenten, einschließlich eines Slot-Loading-SuperDrive-CD/DVD-Laufwerks.",
+            "it": "Una serie di personal computer all-in-one creati da Apple Inc. nel 1998. Il case compatto del computer ospita un monitor e tutti i componenti del sistema, incluso un'unità CD/DVD SuperDrive con caricamento a slot.",
+            "fr": "Une série d'ordinateurs personnels tout-en-un créés par Apple Inc. en 1998. Le boîtier compact de l'ordinateur abrite un moniteur et tous les composants du système, y compris un lecteur CD/DVD SuperDrive à chargement par fente.",
+            "es": "Una serie de computadoras personales todo en uno creadas por Apple Inc. en 1998. La carcasa compacta de la computadora alberga un monitor y todos los componentes del sistema, incluida una unidad SuperDrive de CD/DVD con carga por ranura."
+        },
+        "interestingFacts": [
+            {
+                "en": "Processor: 4-core Intel Core i5 3.4 GHz (I5-4670) Haswell, Turbo Boost up to 3.8 GHz.",
+                "ru": "Процессор: 4-ядерный Intel Core i5 3,4 ГГц (I5-4670) Haswell, Turbo Boost до 3,8 ГГц.",
+                "de": "Prozessor: 4-Core Intel Core i5 3,4 GHz (I5-4670) Haswell, Turbo Boost bis zu 3,8 GHz.",
+                "it": "Processore: Intel Core i5 3.4 GHz (I5-4670) Haswell quad-core, Turbo Boost fino a 3.8 GHz.",
+                "fr": "Processeur : Intel Core i5 quadricœur 3,4 GHz (I5-4670) Haswell, Turbo Boost jusqu'à 3,8 GHz.",
+                "es": "Procesador: Intel Core i5 de cuatro núcleos a 3,4 GHz (I5-4670) Haswell, Turbo Boost de hasta 3,8 GHz."
+            },
+            {
+                "en": "Memory: 8-32 GB DDR3 1600 MHz.",
+                "ru": "Память: 8-32 ГБ DDR3 1600 МГц.",
+                "de": "Speicher: 8-32 GB DDR3 1600 MHz.",
+                "it": "Memoria: 8-32 GB DDR3 1600 MHz.",
+                "fr": "Mémoire : 8-32 Go DDR3 1600 MHz.",
+                "es": "Memoria: 8-32 GB DDR3 1600 MHz."
+            },
+            {
+                "en": "Hard drive: Apple HDD 1000 GB is installed as standard.",
+                "ru": "Жесткий диск: Apple HDD 1000 ГБ устанавливается в стандартной комплектации.",
+                "de": "Festplatte: Apple HDD 1000 GB ist standardmäßig installiert.",
+                "it": "Disco rigido: Apple HDD da 1000 GB installato di serie.",
+                "fr": "Disque dur : Apple HDD de 1 000 Go est installé de série.",
+                "es": "Disco duro: Apple HDD de 1000 GB instalado de serie."
+            },
+            {
+                "en": "Installation of two drives is allowed: one HDD or SSD SATA-III and one SSD PCI-e.",
+                "ru": "Допускается установка двух накопителей: один HDD или SSD SATA-III и один SSD PCI-e.",
+                "de": "Der Einbau von zwei Laufwerken ist zulässig: eine HDD oder SSD SATA-III und eine SSD PCI-e.",
+                "it": "È consentita l'installazione di due unità: un HDD o SSD SATA-III e un SSD PCI-e.",
+                "fr": "L'installation de deux lecteurs est autorisée : un HDD ou SSD SATA-III et un SSD PCI-e.",
+                "es": "Se permite la instalación de dos unidades: un HDD o SSD SATA-III y un SSD PCI-e."
+            }
+        ]
+    
+}

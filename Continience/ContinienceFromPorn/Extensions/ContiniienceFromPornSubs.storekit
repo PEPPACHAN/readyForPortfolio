@@ -1,0 +1,172 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "CF17A156",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "CAB09A9D",
+      "localizations" : [
+
+      ],
+      "name" : "Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.90",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "188B52B4",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "EN",
+              "displayName" : "Yearly plan",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "RU",
+              "displayName" : "YEarly plan",
+              "locale" : "ru"
+            },
+            {
+              "description" : "DE",
+              "displayName" : "YEArly plan",
+              "locale" : "de"
+            },
+            {
+              "description" : "FR",
+              "displayName" : "YEARly plan",
+              "locale" : "fr"
+            }
+          ],
+          "productID" : "com.yearlyaccess",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly plan",
+          "subscriptionGroupID" : "CAB09A9D",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.90",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "A270150A",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "EN",
+              "displayName" : "Monthly plan",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "RU",
+              "displayName" : "MOnthly plan",
+              "locale" : "ru"
+            },
+            {
+              "description" : "DE",
+              "displayName" : "MONthly plan",
+              "locale" : "de"
+            },
+            {
+              "description" : "FR",
+              "displayName" : "MONThly plan",
+              "locale" : "fr"
+            }
+          ],
+          "productID" : "com.monthlyaccess",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Monthly plan",
+          "subscriptionGroupID" : "CAB09A9D",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,90 @@
+{
+    "title": {
+         "en": "Rose Jumilia",
+         "ru": "Роза Джумилия",
+         "de": "Rose Jumilia",
+         "it": "Rosa Jumilia",
+         "fr": "Rose Jumilia",
+         "es": "Rosa Jumilia"
+     },
+     "objectType": {
+         "en": "Flower",
+         "ru": "Цветок",
+         "de": "Blume",
+         "it": "Fiore",
+         "fr": "Fleur",
+         "es": "Flor"
+     },
+     "firstparameterType": {
+         "en": "Variety",
+         "ru": "Сорт",
+         "de": "Sorte",
+         "it": "Varietà",
+         "fr": "Variété",
+         "es": "Variedad"
+     },
+     "parameterType": {
+         "en": "Height",
+         "ru": "Высота",
+         "de": "Höhe",
+         "it": "Altezza",
+         "fr": "Hauteur",
+         "es": "Altura"
+     },
+    "firstparameterValue": "Hybrid tea",
+    "parameterValue": "120 cm",
+    "description": {
+            "en": "Jumilia roses are spectacular white flowers, the delicate petals of which are framed by a bright crimson blush. These roses leave no one indifferent: the variety was bred for cutting, but is recognized as one of the most beloved among gardeners.",
+            "ru": "Розы Джумилия - это эффектные белые цветы, нежные лепестки которых обрамлены ярким малиновым румянцем. Эти розы никого не оставляют равнодушным: сорт был выведен для срезки, но признан одним из самых любимых среди садоводов.",
+            "de": "Jumilia-Rosen sind spektakuläre weiße Blumen, deren zarte Blütenblätter von einem leuchtend purpurroten Hauch umrahmt werden. Diese Rosen lassen niemanden gleichgültig: Die Sorte wurde für den Schnitt gezüchtet, ist aber als eine der beliebtesten unter Gärtnern anerkannt.",
+            "it": "Le rose Jumilia sono spettacolari fiori bianchi, i cui delicati petali sono incorniciati da un brillante rossore cremisi. Queste rose non lasciano indifferenti: la varietà è stata creata per il taglio, ma è riconosciuta come una delle più amate tra i giardinieri.",
+            "fr": "Les roses Jumilia sont des fleurs blanches spectaculaires, dont les pétales délicats sont encadrés d'un éclat rouge carmin. Ces roses ne laissent personne indifférent : la variété a été créée pour la coupe, mais est reconnue comme l'une des plus appréciées des jardiniers.",
+            "es": "Las rosas Jumilia son flores blancas espectaculares, cuyos delicados pétalos están enmarcados por un brillante rubor carmesí. Estas rosas no dejan indiferente a nadie: la variedad fue creada para el corte, pero es reconocida como una de las más queridas entre los jardineros."
+        },
+    "links": [
+        {
+            "imageUrl": "rose1",
+            "websiteUrl": "gardening250.com",
+            "websiteTitle": "Roses for you"
+        },
+        {
+            "imageUrl": "rose2",
+            "websiteUrl": "flowerworld.com",
+            "websiteTitle": "Top 10 best roses"
+        },
+    ],
+    "interestingFacts": [
+        {
+            "en": "Jumilia bushes are ideal as an elegant hedge.",
+            "ru": "Кусты Джумилии идеально подходят в качестве элегантной живой изгороди.",
+            "de": "Jumilia-Sträucher eignen sich ideal als elegante Hecke.",
+            "it": "I cespugli di Jumilia sono ideali come elegante siepe.",
+            "fr": "Les buissons de Jumilia sont idéaux comme haie élégante.",
+            "es": "Los arbustos de Jumilia son ideales como un elegante seto."
+        },
+        {
+            "en": "The Jumilia rose variety can remain fresh for up to two weeks.",
+            "ru": "Сорт роз Джумилия может оставаться свежим до двух недель.",
+            "de": "Die Jumilia-Rosensorte kann bis zu zwei Wochen frisch bleiben.",
+            "it": "La varietà di rosa Jumilia può rimanere fresca fino a due settimane.",
+            "fr": "La variété de rose Jumilia peut rester fraîche jusqu'à deux semaines.",
+            "es": "La variedad de rosa Jumilia puede permanecer fresca hasta dos semanas."
+        },
+        {
+            "en": "Landscape designers love Jumilia because it can even be used to decorate open ground.",
+            "ru": "Ландшафтные дизайнеры любят Джумилию за то, что ее можно использовать даже для украшения открытого грунта.",
+            "de": "Landschaftsgestalter lieben Jumilia, weil sie sogar zur Dekoration von offenem Gelände verwendet werden kann.",
+            "it": "I paesaggisti amano Jumilia perché può essere utilizzata anche per decorare terreni aperti.",
+            "fr": "Les paysagistes adorent Jumilia car elle peut même être utilisée pour décorer les espaces ouverts.",
+            "es": "A los diseñadores de paisajes les encanta Jumilia porque incluso se puede usar para decorar terrenos abiertos."
+        },
+        {
+            "en": "Jumilia roses bloom twice in the garden and can withstand even the sharply continental climate and cool weather.",
+            "ru": "Розы Джумилия дважды цветут в саду и выдерживают даже резко континентальный климат и прохладную погоду.",
+            "de": "Jumilia-Rosen blühen zweimal im Garten und halten selbst dem ausgeprägt kontinentalen Klima und kühlem Wetter stand.",
+            "it": "Le rose Jumilia fioriscono due volte in giardino e resistono anche al clima fortemente continentale e al clima fresco.",
+            "fr": "Les roses Jumilia fleurissent deux fois dans le jardin et peuvent même résister au climat continental et aux intempéries.",
+            "es": "Las rosas Jumilia florecen dos veces en el jardín y pueden soportar incluso el clima continental y el clima frío."
+        }
+    ]
+}

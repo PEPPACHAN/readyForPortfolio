@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>CFBundleURLTypes</key>
+        <array>
+            <dict/>
+        </array>
+        
+        <key>NSMicrophoneUsageDescription</key>
+        <string>The app requires access to your microphone for transcripting your voice.</string>
+        <key>NSSpeechRecognitionUsageDescription</key>
+        <string>The app requires access to speech recognizing to transcript voice to text.</string>
+        
+        <key>NSCameraUsageDescription</key>
+        <string>The app uses the camera to scan objects around you. After analysis, you’ll receive detailed information about them and photo will not be used for other purposes.</string>
+        <key>NSPhotoLibraryUsageDescription</key>
+        <string>The application uses your gallery to analyze objects in selected images. After scanning, you will get detailed information about them and photo will not be used for other purposes.</string>
+        
+        <key>NSAppTransportSecurity</key>
+        <dict>
+            <key>NSAllowsArbitraryLoads</key>
+            <true/>
+        </dict>
+        <!--    <key>NSPhotoLibraryAddUsageDescription</key>-->
+        <!--    <string>Приложение хочет сохранять фото в галерее</string>-->
+        
+    </dict>
+</plist>

@@ -1,0 +1,83 @@
+{
+    "firstparameterValue": "$7-12",
+    "parameterValue": "502",
+    "links": [
+        {
+            "imageUrl": "burger1",
+            "websiteUrl": "1000recipes.com",
+            "websiteTitle": "Grill & Chill Burgers"
+        },
+        {
+            "imageUrl": "burger2",
+            "websiteUrl": "wherestheburger.com",
+            "websiteTitle": "Burger Bliss Co."
+        },
+    ],
+      "title": {
+        "en": "BBQ burger",
+        "ru": "BBQ бургер",
+        "de": "BBQ Burger",
+        "it": "BBQ burger",
+        "fr": "Burger BBQ",
+        "es": "Hamburguesa BBQ"
+      },
+      "objectType": {
+        "en": "fast food",
+        "ru": "фастфуд",
+        "de": "Fast Food",
+        "it": "fast food",
+        "fr": "restauration rapide",
+        "es": "comida rápida"
+      },
+      "firstparameterType": {
+        "en": "Price",
+        "ru": "Цена",
+        "de": "Preis",
+        "it": "Prezzo",
+        "fr": "Prix",
+        "es": "Precio"
+      },
+      "parameterType": {
+        "en": "Calories",
+        "ru": "Калории",
+        "de": "Kalorien",
+        "it": "Calorie",
+        "fr": "Calories",
+        "es": "Calorías"
+      },
+      "description": {
+        "en": "BBQ Burger Recipe\n\nIngredients (for 1 serving):bun — 1 pc.;\nmarbled beef patty — 180 g;\nbeef bacon — 50 g;\nBBQ sauce — 30 g;\ntomato — to taste;\nred onion — to taste;\nromano lettuce — 1 leaf.\nMethod of preparation:\nCut the bun in half and fry the cut side. Grease both halves with sauce. Fry the patty on the grill or in a dry frying pan, about 3 minutes on each side.Fry the bacon until it becomes crispy.Put the hot patty on the bottom half of the bun. Top with two tomato slices, a lettuce leaf, onion rings and bacon. Cover the burger with the top bun and secure with a skewer.",
+        "ru": "Рецепт BBQ Бургера\n\nИнгредиенты (на 1 порцию): булочка — 1 шт.;\nкотлета из мраморной говядины — 180 г;\nговяжий бекон — 50 г;\nсоус BBQ — 30 г;\nпомидор — по вкусу;\nкрасный лук — по вкусу;\nсалат ромэн — 1 лист.\nСпособ приготовления:\nРазрежьте булочку пополам и поджарьте срезанную сторону. Смажьте обе половинки соусом. Обжарьте котлету на гриле или в сухой сковороде, примерно по 3 минуты с каждой стороны. Обжарьте бекон до хрустящей корочки. Положите горячую котлету на нижнюю половинку булочки. Сверху положите два ломтика помидора, лист салата, кольца лука и бекон. Накройте бургер верхней булочкой и закрепите шпажкой.",
+        "de": "BBQ Burger Rezept\n\nZutaten (für 1 Portion):Brötchen — 1 Stk.;\nFrikadelle vom Marmorierten Rind — 180 g;\nRindfleisch-Bacon — 50 g;\nBBQ-Sauce — 30 g;\nTomate — nach Geschmack;\nrote Zwiebel — nach Geschmack;\nRömersalat — 1 Blatt.\nZubereitung:\nSchneiden Sie das Brötchen in zwei Hälften und braten Sie die Schnittseite an. Fetten Sie beide Hälften mit Sauce ein. Braten Sie die Frikadelle auf dem Grill oder in einer trockenen Bratpfanne etwa 3 Minuten von jeder Seite.Braten Sie den Speck, bis er knusprig ist.Legen Sie die heiße Frikadelle auf die untere Hälfte des Brötchens. Belegen Sie sie mit zwei Tomatenscheiben, einem Salatblatt, Zwiebelringen und Speck. Decken Sie den Burger mit dem oberen Brötchen ab und sichern Sie ihn mit einem Spieß.",
+        "it": "Ricetta dell'hamburger BBQ\n\nIngredienti (per 1 porzione):panino — 1 pz.;\nmedaglione di manzo marmorizzato — 180 g;\nbacon di manzo — 50 g;\nsalsa BBQ — 30 g;\npomodoro — q.b.;\ncipolla rossa — q.b.;\nlattuga romana — 1 foglia.\nMetodo di preparazione:\nTagliare il panino a metà e friggere il lato tagliato. Ungere entrambe le metà con la salsa. Friggere il medaglione sulla griglia o in una padella asciutta per circa 3 minuti per lato.Friggere il bacon fino a renderlo croccante.Mettere il medaglione caldo sulla metà inferiore del panino. Guarnire con due fette di pomodoro, una foglia di lattuga, anelli di cipolla e bacon. Coprire l'hamburger con la parte superiore del panino e fissarlo con uno spiedino.",
+        "fr": "Recette du Burger BBQ\n\nIngrédients (pour 1 portion) : pain — 1 pièce ;\nsteak haché de bœuf marbré — 180 g ;\nlard de bœuf — 50 g ;\nsauce BBQ — 30 g ;\ntomate — au goût ;\noignon rouge — au goût ;\nlaitue romaine — 1 feuille.\nMode de préparation :\nCoupez le pain en deux et faites frire le côté coupé. Badigeonnez les deux moitiés de sauce. Faites frire le steak haché sur le grill ou dans une poêle sèche, environ 3 minutes de chaque côté.Faites frire le bacon jusqu’à ce qu’il devienne croustillant.Déposez le steak haché chaud sur la moitié inférieure du pain. Garnissez de deux tranches de tomate, d’une feuille de laitue, de rondelles d’oignon et de bacon. Couvrez le burger avec la partie supérieure du pain et fixez-le avec une brochette.",
+        "es": "Receta de Hamburguesa BBQ\n\nIngredientes (para 1 porción):panecillo — 1 pieza;\nmedallón de ternera marmolada — 180 g;\ntocino de ternera — 50 g;\nsalsa BBQ — 30 g;\ntomate — al gusto;\ncebolla roja — al gusto;\nlechuga romana — 1 hoja.\nMétodo de preparación:\nCorta el panecillo por la mitad y fríe el lado cortado. Unte ambas mitades con salsa. Fríe el medallón a la parrilla o en una sartén seca durante unos 3 minutos por cada lado.Fríe el tocino hasta que esté crujiente.Coloca el medallón caliente en la mitad inferior del panecillo. Cubre con dos rodajas de tomate, una hoja de lechuga, aros de cebolla y tocino. Cubre la hamburguesa con la parte superior del panecillo y asegúrala con una brocheta."
+      },
+      "interestingFacts": [
+        {
+          "en": "Depending on the filling, the calorie content of a burger can vary significantly.",
+          "ru": "В зависимости от наполняемости, калорийность бургера может существенно отличаться.",
+          "de": "Je nach Füllung kann der Kaloriengehalt eines Burgers erheblich variieren.",
+          "it": "A seconda del ripieno, il contenuto calorico di un hamburger può variare notevolmente.",
+          "fr": "Selon la garniture, la teneur en calories d'un hamburger peut varier considérablement.",
+          "es": "Dependiendo del relleno, el contenido calórico de una hamburguesa puede variar significativamente."
+        },
+        {
+          "en": "The name of the dish comes from the \"Hamburg steak\", which refugees from Germany brought to America.",
+          "ru": "Название блюда произошло от «гамбургского стейка», который беженцы из германии привезли в Америку",
+          "de": "Der Name des Gerichts stammt vom „Hamburger Steak“, das Flüchtlinge aus Deutschland nach Amerika brachten.",
+          "it": "Il nome del piatto deriva dalla \"bistecca amburghese\", che i rifugiati dalla Germania portarono in America.",
+          "fr": "Le nom du plat vient du « steak de Hambourg », que les réfugiés d’Allemagne ont apporté en Amérique.",
+          "es": "El nombre del plato proviene del \"filete de Hamburgo\", que los refugiados de Alemania trajeron a Estados Unidos."
+        },
+        {
+          "en": "Really delicious burgers are only obtained with fresh, soft buns.",
+          "ru": "По настоящему вкусные бургеры получаются только со свежей мягкой булочкой",
+          "de": "Wirklich leckere Burger erhält man nur mit frischen, weichen Brötchen.",
+          "it": "Gli hamburger davvero gustosi si ottengono solo con panini freschi e morbidi.",
+          "fr": "Les burgers vraiment délicieux ne sont obtenus qu’avec des pains frais et moelleux.",
+          "es": "Las hamburguesas realmente deliciosas solo se obtienen con panecillos frescos y suaves."
+        }
+      ]
+    
+}

@@ -1,0 +1,83 @@
+{
+    "title": {
+        "en": "Porsche 911 Turbo S 992",
+        "ru": "Porsche 911 Turbo S 992",
+        "de": "Porsche 911 Turbo S 992",
+        "it": "Porsche 911 Turbo S 992",
+        "fr": "Porsche 911 Turbo S 992",
+        "es": "Porsche 911 Turbo S 992"
+    },
+    "objectType": {
+        "en": "Car",
+        "ru": "Автомобиль",
+        "de": "Auto",
+        "it": "Auto",
+        "fr": "Voiture",
+        "es": "Coche"
+    },
+    "firstparameterType": {
+        "en": "Avg. Price",
+        "ru": "Средняя цена",
+        "de": "Durchschnittspreis",
+        "it": "Prezzo medio",
+        "fr": "Prix moyen",
+        "es": "Precio promedio"
+    },
+    "parameterType": {
+        "en": "Year",
+        "ru": "Год",
+        "de": "Jahr",
+        "it": "Anno",
+        "fr": "Année",
+        "es": "Año"
+    },
+    
+    "firstparameterValue": "$142 355",
+    "parameterValue": "2018",
+    "description": {
+        "en": "The Porsche 992 is the eighth and current generation of the Porsche 911 sports car, which was introduced at the Porsche Experience Center in Los Angeles on 27 November 2018.",
+        "ru": "Porsche 992 - это восьмое и текущее поколение спортивного автомобиля Porsche 911, представленное в Porsche Experience Center в Лос-Анджелесе 27 ноября 2018 года.",
+        "de": "Der Porsche 992 ist die achte und aktuelle Generation des Sportwagens Porsche 911, der am 27. November 2018 im Porsche Experience Center in Los Angeles vorgestellt wurde.",
+        "it": "La Porsche 992 è l'ottava e attuale generazione dell'auto sportiva Porsche 911, presentata al Porsche Experience Center di Los Angeles il 27 novembre 2018.",
+        "fr": "La Porsche 992 est la huitième et actuelle génération de la voiture de sport Porsche 911, qui a été présentée au Porsche Experience Center de Los Angeles le 27 novembre 2018.",
+        "es": "El Porsche 992 es la octava y actual generación del deportivo Porsche 911, que se presentó en el Porsche Experience Center de Los Ángeles el 27 de noviembre de 2018."
+    },
+    "interestingFacts": [
+        {
+            "en": "New generation: 6-cylinder twin-turbo flat-six engine with variable turbine geometry (VTG).",
+            "ru": "Новое поколение: 6-цилиндровый оппозитный двигатель с двойным турбонаддувом и изменяемой геометрией турбины (VTG).",
+            "de": "Neue Generation: 6-Zylinder-Biturbo-Boxermotor mit variabler Turbinengeometrie (VTG).",
+            "it": "Nuova generazione: motore boxer a sei cilindri biturbo con geometria variabile della turbina (VTG).",
+            "fr": "Nouvelle génération : moteur flat-six biturbo à 6 cylindres avec géométrie variable de turbine (VTG).",
+            "es": "Nueva generación: motor bóxer de seis cilindros con doble turbocompresor y geometría de turbina variable (VTG)."
+        },
+        {
+            "en": "The exhaust manifold borrowed from the 911 GT2 RS improves engine response and efficiency thanks to its improved flow dynamics.",
+            "ru": "Выпускной коллектор, заимствованный у 911 GT2 RS, улучшает отклик двигателя и эффективность благодаря улучшенной динамике потока.",
+            "de": "Der vom 911 GT2 RS übernommene Abgaskrümmer verbessert das Ansprechverhalten und die Effizienz des Motors dank seiner verbesserten Strömungsdynamik.",
+            "it": "Il collettore di scarico preso in prestito dalla 911 GT2 RS migliora la risposta e l'efficienza del motore grazie alla sua migliore dinamica di flusso.",
+            "fr": "Le collecteur d'échappement emprunté à la 911 GT2 RS améliore la réponse du moteur et son efficacité grâce à sa dynamique de flux améliorée.",
+            "es": "El colector de escape tomado del 911 GT2 RS mejora la respuesta del motor y la eficiencia gracias a su dinámica de flujo mejorada."
+        },
+        {
+            "en": "The 911 Turbo engine produces 427 kW (580 hp), while the 911 Turbo S even produces 478 kW (650 hp).",
+            "ru": "Двигатель 911 Turbo выдает 427 кВт (580 л.с.), а 911 Turbo S - даже 478 кВт (650 л.с.).",
+            "de": "Der 911 Turbo Motor leistet 427 kW (580 PS), während der 911 Turbo S sogar 478 kW (650 PS) leistet.",
+            "it": "Il motore della 911 Turbo eroga 427 kW (580 CV), mentre la 911 Turbo S eroga addirittura 478 kW (650 CV).",
+            "fr": "Le moteur de la 911 Turbo développe 427 kW (580 ch), tandis que la 911 Turbo S développe même 478 kW (650 ch).",
+            "es": "El motor del 911 Turbo produce 427 kW (580 CV), mientras que el 911 Turbo S incluso produce 478 kW (650 CV)."
+        }
+    ],
+    "links": [
+        {
+            "imageUrl": "car1",
+            "websiteUrl": "porsche911.com",
+            "websiteTitle": "Perfomance sport"
+        },
+        {
+            "imageUrl": "car2",
+            "websiteUrl": "worldbestcar.com",
+            "websiteTitle": "Premium Car"
+        },
+    ]
+}

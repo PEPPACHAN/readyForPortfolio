@@ -1,0 +1,228 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "C07CD53A",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "11346E6E",
+      "localizations" : [
+
+      ],
+      "name" : "AutoRenew",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "9990.00",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "CA5E153B",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Year english",
+              "displayName" : "Year-en",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Year german",
+              "displayName" : "Year-de",
+              "locale" : "de"
+            },
+            {
+              "description" : "Year spanish",
+              "displayName" : "Year-sp",
+              "locale" : "es_ES"
+            },
+            {
+              "description" : "Year french",
+              "displayName" : "Year-fr",
+              "locale" : "fr"
+            },
+            {
+              "description" : "Year russian",
+              "displayName" : "Year-ru",
+              "locale" : "ru"
+            }
+          ],
+          "productID" : "com.akhmed.year",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "YearlyPlan",
+          "subscriptionGroupID" : "11346E6E",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "1790.00",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "8B602A7B",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Month english",
+              "displayName" : "Month-en",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Month german",
+              "displayName" : "Month-de",
+              "locale" : "de"
+            },
+            {
+              "description" : "Month spanish",
+              "displayName" : "Month-sp",
+              "locale" : "es_ES"
+            },
+            {
+              "description" : "Month french",
+              "displayName" : "Month-fr",
+              "locale" : "fr"
+            },
+            {
+              "description" : "Month russian",
+              "displayName" : "Month-ru",
+              "locale" : "ru"
+            }
+          ],
+          "productID" : "com.akhmed.month",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "MonthlyPlan",
+          "subscriptionGroupID" : "11346E6E",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "899.00",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "86B87382",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Week german",
+              "displayName" : "Week-de",
+              "locale" : "de"
+            },
+            {
+              "description" : "Week spanish",
+              "displayName" : "Week-sp",
+              "locale" : "es_ES"
+            },
+            {
+              "description" : "Week english",
+              "displayName" : "Week-en",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Week french",
+              "displayName" : "Week-fr",
+              "locale" : "fr"
+            },
+            {
+              "description" : "Week russian",
+              "displayName" : "Week-ru",
+              "locale" : "ru"
+            }
+          ],
+          "productID" : "com.akhmed.week",
+          "recurringSubscriptionPeriod" : "P1W",
+          "referenceName" : "WeeklyPlan",
+          "subscriptionGroupID" : "11346E6E",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

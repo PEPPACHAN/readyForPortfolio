@@ -1,0 +1,91 @@
+{
+    "firstparameterValue": "Lepidoptera",
+    "parameterValue": "New Guinea",
+    "links": [
+        {
+            "imageUrl": "butterfly1",
+            "websiteUrl": "rarespecies.com",
+            "websiteTitle": "World of butterflies"
+        },
+        {
+            "imageUrl": "butterfly2",
+            "websiteUrl": "allaboutinsects.com",
+            "websiteTitle": "Are they dangerous?"
+        },
+    ],
+      "title": {
+        "en": "Queen Alexandra's Birdwing",
+        "ru": "Птицекрылка королевы Александры",
+        "de": "Königin-Alexandra-Vogelfalter",
+        "it": "Birdwing della Regina Alexandra",
+        "fr": "Ornithoptère de la Reine Alexandra",
+        "es": "Ornithoptera de la Reina Alexandra"
+      },
+      "objectType": {
+        "en": "Insect",
+        "ru": "Насекомое",
+        "de": "Insekt",
+        "it": "Insetto",
+        "fr": "Insecte",
+        "es": "Insecto"
+      },
+      "firstparameterType": {
+        "en": "Insect order",
+        "ru": "Отряд насекомых",
+        "de": "Insektenordnung",
+        "it": "Ordine degli insetti",
+        "fr": "Ordre d'insectes",
+        "es": "Orden de insectos"
+      },
+      "parameterType": {
+        "en": "Habitat",
+        "ru": "Среда обитания",
+        "de": "Lebensraum",
+        "it": "Habitat",
+        "fr": "Habitat",
+        "es": "Hábitat"
+      },
+      "description": {
+        "en": "Queen Alexandra's birdwing (Ornithoptera alexandrae) is a species of butterfly of the genus Ornithoptera in the swallowtail family. Queen Alexandra's Birdwing inhabits lowland tropical rainforests where food plants are available for caterpillars to feed on.",
+        "ru": "Птицекрылка королевы Александры (Ornithoptera alexandrae) — вид бабочек из рода Ornithoptera семейства парусников. Птицекрылка королевы Александры обитает в низинных тропических лесах, где есть кормовые растения для питания гусениц.",
+        "de": "Königin-Alexandra-Vogelfalter (Ornithoptera alexandrae) ist eine Schmetterlingsart aus der Gattung Ornithoptera in der Familie der Schwalbenschwänze. Der Königin-Alexandra-Vogelfalter bewohnt tropische Tieflandregenwälder, in denen Futterpflanzen für die Fütterung von Raupen vorhanden sind.",
+        "it": "Il birdwing della Regina Alexandra (Ornithoptera alexandrae) è una specie di farfalla del genere Ornithoptera nella famiglia dei papilionidi. Il birdwing della Regina Alexandra abita le foreste pluviali tropicali di pianura dove sono disponibili piante alimentari per l'alimentazione dei bruchi.",
+        "fr": "L'ornithoptère de la reine Alexandra (Ornithoptera alexandrae) est une espèce de papillon du genre Ornithoptera de la famille des papilionidés. L'ornithoptère de la reine Alexandra habite les forêts tropicales humides de plaine où des plantes nourricières sont disponibles pour l'alimentation des chenilles.",
+        "es": "La ornithoptera de la Reina Alexandra (Ornithoptera alexandrae) es una especie de mariposa del género Ornithoptera de la familia Papilionidae. La ornithoptera de la Reina Alexandra habita en las selvas tropicales de tierras bajas donde hay plantas alimenticias disponibles para que se alimenten las orugas."
+      },
+      "interestingFacts": [
+        {
+          "en": "The wingspan of males reaches 14.7–22 cm, females – 18.7–24.8 cm.",
+          "ru": "Размах крыльев самцов достигает 14,7–22 см, самок — 18,7–24,8 см.",
+          "de": "Die Flügelspannweite der Männchen erreicht 14,7–22 cm, die der Weibchen 18,7–24,8 cm.",
+          "it": "L'apertura alare dei maschi raggiunge i 14,7–22 cm, delle femmine – 18,7–24,8 cm.",
+          "fr": "L'envergure des mâles atteint 14,7–22 cm, celle des femelles – 18,7–24,8 cm.",
+          "es": "La envergadura de los machos alcanza los 14,7–22 cm, la de las hembras – 18,7–24,8 cm."
+        },
+        {
+          "en": "It is considered one of the largest butterflies in the world in terms of wingspan.",
+          "ru": "Считается одной из крупнейших бабочек в мире по размаху крыльев.",
+          "de": "Sie gilt als einer der größten Schmetterlinge der Welt in Bezug auf die Flügelspannweite.",
+          "it": "È considerata una delle farfalle più grandi del mondo in termini di apertura alare.",
+          "fr": "Elle est considérée comme l'un des plus grands papillons du monde en termes d'envergure.",
+          "es": "Se considera una de las mariposas más grandes del mundo en términos de envergadura."
+        },
+        {
+          "en": "It is an endangered species listed by the International Union for Conservation of Nature and has been protected since 1966.",
+          "ru": "Это исчезающий вид, внесенный в список Международного союза охраны природы и находящийся под охраной с 1966 года.",
+          "de": "Sie ist eine gefährdete Art, die von der Internationalen Union für Naturschutz gelistet ist und seit 1966 geschützt ist.",
+          "it": "È una specie in via di estinzione elencata dall'Unione internazionale per la conservazione della natura ed è protetta dal 1966.",
+          "fr": "C'est une espèce menacée d'extinction répertoriée par l'Union internationale pour la conservation de la nature et protégée depuis 1966.",
+          "es": "Es una especie en peligro de extinción catalogada por la Unión Internacional para la Conservación de la Naturaleza y está protegida desde 1966."
+        },
+        {
+          "en": "The species is included in Appendix I of the CITES list - international trade in it is prohibited.",
+          "ru": "Вид включен в Приложение I списка СИТЕС - международная торговля им запрещена.",
+          "de": "Die Art ist in Anhang I der CITES-Liste aufgeführt - der internationale Handel mit ihr ist verboten.",
+          "it": "La specie è inclusa nell'appendice I dell'elenco CITES: il commercio internazionale è vietato.",
+          "fr": "L'espèce est inscrite à l'annexe I de la liste CITES - le commerce international en est interdit.",
+          "es": "La especie está incluida en el Apéndice I de la lista de la CITES: el comercio internacional está prohibido."
+        }
+      ]
+    
+}

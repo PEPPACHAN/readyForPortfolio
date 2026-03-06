@@ -1,0 +1,90 @@
+{
+    "firstparameterValue": "France",
+    "parameterValue": "324 m",
+    "links": [
+        {
+            "imageUrl": "paris1",
+            "websiteUrl": "attractionsguide.com",
+            "websiteTitle": "France"
+        },
+        {
+            "imageUrl": "paris2",
+            "websiteUrl": "frenchguide.com",
+            "websiteTitle": "Where to go?"
+        },
+    ],
+      "title": {
+        "en": "The Eiffel Tower",
+        "ru": "Эйфелева башня",
+        "de": "Der Eiffelturm",
+        "it": "La Torre Eiffel",
+        "fr": "La Tour Eiffel",
+        "es": "La Torre Eiffel"
+      },
+      "objectType": {
+        "en": "Metal tower",
+        "ru": "Металлическая башня",
+        "de": "Metallturm",
+        "it": "Torre di metallo",
+        "fr": "Tour métallique",
+        "es": "Torre de metal"
+      },
+      "firstparameterType": {
+        "en": "Country",
+        "ru": "Страна",
+        "de": "Land",
+        "it": "Paese",
+        "fr": "Pays",
+        "es": "País"
+      },
+      "parameterType": {
+        "en": "Height",
+        "ru": "Высота",
+        "de": "Höhe",
+        "it": "Altezza",
+        "fr": "Hauteur",
+        "es": "Altura"
+      },
+      "description": {
+        "en": "The Eiffel Tower is one of the most recognizable landmarks in the world. The symbol of Paris and all of France. It was created as a temporary structure for an exhibition, but became a decoration of the city for many years. Today, thousands of lights are lit on it at night, so it is clearly visible even late in the evening.",
+        "ru": "Эйфелева башня — один из самых узнаваемых ориентиров в мире. Символ Парижа и всей Франции. Она была создана как временная структура для выставки, но на долгие годы стала украшением города. Сегодня ночью на ней зажигаются тысячи огней, поэтому ее хорошо видно даже поздно вечером.",
+        "de": "Der Eiffelturm ist eines der bekanntesten Wahrzeichen der Welt. Das Symbol von Paris und ganz Frankreich. Sie wurde als temporäre Struktur für eine Ausstellung geschaffen, entwickelte sich aber über viele Jahre zu einer Dekoration der Stadt. Heute werden nachts Tausende von Lichtern auf ihr angezündet, so dass sie auch spät abends noch gut sichtbar ist.",
+        "it": "La Torre Eiffel è uno dei punti di riferimento più riconoscibili al mondo. Il simbolo di Parigi e di tutta la Francia. È stata creata come struttura temporanea per un'esposizione, ma è diventata una decorazione della città per molti anni. Oggi, migliaia di luci vengono accese di notte, quindi è chiaramente visibile anche a tarda sera.",
+        "fr": "La Tour Eiffel est l'un des monuments les plus reconnaissables au monde. Le symbole de Paris et de toute la France. Elle a été créée comme une structure temporaire pour une exposition, mais est devenue une décoration de la ville pendant de nombreuses années. Aujourd'hui, des milliers de lumières y sont allumées la nuit, elle est donc clairement visible même tard dans la soirée.",
+        "es": "La Torre Eiffel es uno de los monumentos más reconocibles del mundo. El símbolo de París y de toda Francia. Fue creada como una estructura temporal para una exposición, pero se convirtió en una decoración de la ciudad durante muchos años. Hoy en día, miles de luces se encienden en ella por la noche, por lo que es claramente visible incluso a altas horas de la noche."
+      },
+      "interestingFacts": [
+        {
+          "en": "Date of foundation: January 28, 1887 and March 31, 1889",
+          "ru": "Дата основания: 28 января 1887 г. и 31 марта 1889 г.",
+          "de": "Gründungsdatum: 28. Januar 1887 und 31. März 1889",
+          "it": "Data di fondazione: 28 gennaio 1887 e 31 marzo 1889",
+          "fr": "Date de fondation : 28 janvier 1887 et 31 mars 1889",
+          "es": "Fecha de fundación: 28 de enero de 1887 y 31 de marzo de 1889"
+        },
+        {
+          "en": "The metal structure weighs 7,300 tons with a concrete foundation.",
+          "ru": "Металлическая конструкция весит 7300 тонн с бетонным фундаментом.",
+          "de": "Die Metallkonstruktion wiegt 7.300 Tonnen mit einem Betonfundament.",
+          "it": "La struttura metallica pesa 7.300 tonnellate con una fondazione in cemento.",
+          "fr": "La structure métallique pèse 7 300 tonnes avec des fondations en béton.",
+          "es": "La estructura metálica pesa 7.300 toneladas con una base de hormigón."
+        },
+        {
+          "en": "Gustave Eiffel called it the 300-meter tower, and the people nicknamed it Eiffel, and that's how the name stayed. Another nickname is Iron Lady.",
+          "ru": "Гюстав Эйфель назвал ее 300-метровой башней, а народ прозвал ее Эйфелевой, так и осталось название. Другое прозвище - Железная леди.",
+          "de": "Gustave Eiffel nannte sie den 300-Meter-Turm, und das Volk nannte sie Eiffelturm, und so blieb der Name. Ein anderer Spitzname ist Eiserne Lady.",
+          "it": "Gustave Eiffel la chiamò la torre di 300 metri e la gente la soprannominò Eiffel, ed è così che è rimasto il nome. Un altro soprannome è Dama di Ferro.",
+          "fr": "Gustave Eiffel l'appelait la tour de 300 mètres, et le peuple l'a surnommée Eiffel, et c'est ainsi que le nom est resté. Un autre surnom est Dame de fer.",
+          "es": "Gustave Eiffel la llamó la torre de 300 metros, y la gente la apodó Eiffel, y así es como se quedó el nombre. Otro apodo es Dama de Hierro."
+        },
+        {
+          "en": "The architectural masterpiece was assembled in a short period of time, thanks to the engineer’s detailed drawings with an accuracy of 0.1 mm.",
+          "ru": "Архитектурный шедевр был собран в короткие сроки благодаря подробным чертежам инженера с точностью до 0,1 мм.",
+          "de": "Das architektonische Meisterwerk wurde in kurzer Zeit zusammengebaut, dank der detaillierten Zeichnungen des Ingenieurs mit einer Genauigkeit von 0,1 mm.",
+          "it": "Il capolavoro architettonico è stato assemblato in un breve periodo di tempo, grazie ai disegni dettagliati dell'ingegnere con una precisione di 0,1 mm.",
+          "fr": "Le chef-d'œuvre architectural a été assemblé en peu de temps grâce aux dessins détaillés de l'ingénieur avec une précision de 0,1 mm.",
+          "es": "La obra maestra arquitectónica se ensambló en un corto período de tiempo, gracias a los dibujos detallados del ingeniero con una precisión de 0,1 mm."
+        }
+      ]
+}
